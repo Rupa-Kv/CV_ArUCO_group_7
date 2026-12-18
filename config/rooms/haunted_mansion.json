@@ -1,0 +1,167 @@
+{
+  "room_id": "haunted_mansion",
+  "name": "Haunted Mansion",
+  "act_title": "Act I: Blackwood Manor",
+  "theme": {
+    "bg_primary": [24, 18, 30],
+    "bg_secondary": [42, 30, 52],
+    "accent": [224, 168, 76],
+    "text_muted": [182, 168, 195]
+  },
+  "difficulties": {
+    "basic": [
+      {
+        "puzzle_id": "1.1",
+        "name": "The Painting That Watches",
+        "object_name": "Oil Portrait of Lord Blackwood",
+        "scene_image": "haunted_mansion_basic.jpg",
+        "hotspot": [0.11, 0.20, 0.16, 0.42],
+        "hotspot_center": [0.19, 0.41],
+        "story_context": "In the pitch-black foyer, a blackened oil portrait hides a forgotten manor crest beneath centuries of soot.",
+        "clue": "Shadows hide the painted truth; bring a mortal flame to see what sleeps behind the canvas.",
+        "interaction_type": "single",
+        "required_markers": [1],
+        "points": 100,
+        "solve_sfx": "fire_whoosh",
+        "wrong_response": "The canvas stays cold and shadowed—that relic sheds no light here.",
+        "hints": [
+          "You need a relic associated with light or fire.",
+          "Think of what illuminates darkness in an old manor.",
+          "Present RELIC #1 (Torch) steadily in front of the camera."
+        ],
+        "success_message": "Warm firelight dances across the canvas, revealing a hidden Moon-and-Key crest etched in gold leaf!"
+      },
+      {
+        "puzzle_id": "1.2",
+        "name": "The Locked Cupboard",
+        "object_name": "Mahogany Apothecary Cupboard",
+        "scene_image": "haunted_mansion_basic.jpg",
+        "hotspot": [0.73, 0.26, 0.21, 0.48],
+        "hotspot_center": [0.83, 0.48],
+        "story_context": "A heavy iron padlock seals the mahogany apothecary cupboard holding Dr. Thorne's earliest manor blueprints.",
+        "clue": "Every house keeps its secrets behind brass and teeth. Offer what turns an iron tumbler.",
+        "interaction_type": "single",
+        "required_markers": [0],
+        "points": 100,
+        "solve_sfx": "padlock_unlock",
+        "wrong_response": "The iron padlock refuses to budge. That relic will not fit the keyhole.",
+        "hints": [
+          "Look for an everyday tool forged to open locks.",
+          "Match the iron padlock with its metal counterpart.",
+          "Present RELIC #0 (Key) steadily in front of the camera."
+        ],
+        "success_message": "Click! The iron padlock springs open, revealing Thorne's blueprints mentioning a Star-driven clock."
+      }
+    ],
+    "intermediate": [
+      {
+        "puzzle_id": "1.3",
+        "name": "The Grandfather Clock",
+        "object_name": "Frozen Grandfather Clock",
+        "scene_image": "haunted_mansion_intermediate.jpg",
+        "hotspot": [0.13, 0.24, 0.16, 0.48],
+        "hotspot_center": [0.21, 0.36],
+        "story_context": "The towering hall clock froze at midnight; an octagonal Star socket replaces its missing minute hand.",
+        "clue": "When the guiding Star points straight to the heavens (UP / 0 deg), the chime of midnight shall wake the gears.",
+        "interaction_type": "orientation",
+        "required_markers": [6],
+        "target_angle_deg": 0.0,
+        "tolerance_deg": 25.0,
+        "points": 150,
+        "solve_sfx": "clock_chime",
+        "wrong_response": "The chimes stay silent; only the celestial Star fits this socket.",
+        "wrong_angle_response": "The Star socket clicks, but its hand is misaligned! Keep TOP arrow pointing straight UP (0 deg).",
+        "hints": [
+          "Use the celestial Star relic and check the live angle gauge.",
+          "Keep the card's TOP arrow pointing straight up toward 12 o'clock (0 deg).",
+          "Hold RELIC #6 (Star) upright within +/-25 deg of 0 deg."
+        ],
+        "success_message": "Twelve deep chimes reverberate through the hall! A concealed panel slides open behind the clock."
+      },
+      {
+        "puzzle_id": "1.4",
+        "name": "The Secret Passage",
+        "object_name": "Twin-Recess Bookcase",
+        "scene_image": "haunted_mansion_intermediate.jpg",
+        "hotspot": [0.57, 0.18, 0.26, 0.56],
+        "hotspot_center": [0.70, 0.46],
+        "story_context": "Behind the clock's panel, a false bookcase conceals the stairway down—guarded by twin sculpted recesses.",
+        "clue": "Knowledge must turn the engine—unite written lore and clockwork mechanism together in the same moment.",
+        "interaction_type": "combination",
+        "required_markers": [7, 4],
+        "points": 150,
+        "solve_sfx": "bookcase_slide",
+        "partial_response": "One recess glows warmly, but both Lore and Mechanism must appear together!",
+        "wrong_response": "The twin recesses remain dark. Seek written knowledge and mechanical drive.",
+        "hints": [
+          "You must hold two cards side-by-side in front of the camera simultaneously.",
+          "Combine the Book (lore) and the Gear (clockwork mechanism).",
+          "Hold RELIC #7 (Book) and RELIC #4 (Gear) together in frame."
+        ],
+        "success_message": "Brass gears groan behind the oak shelves as the bookcase swings inward, revealing a dark spiral stair!"
+      }
+    ],
+    "hard": [
+      {
+        "puzzle_id": "1.5",
+        "name": "The Three Stars",
+        "object_name": "Astral Stairwell Grille",
+        "scene_image": "haunted_mansion_hard.jpg",
+        "hotspot": [0.18, 0.24, 0.22, 0.46],
+        "hotspot_center": [0.29, 0.44],
+        "story_context": "An iron grille bars the descent below three night-sky murals depicting the awakening of dusk.",
+        "clue": "Awaken the night in exact order: first strike the mortal Spark, next summon the pale Queen of Night, and last crown the sky with the Guiding Star.",
+        "interaction_type": "sequence",
+        "required_markers": [1, 5, 6],
+        "points": 200,
+        "solve_sfx": "iron_gate",
+        "wrong_response": "The mural flashes crimson and resets! Follow the order: Spark -> Night Queen -> Star.",
+        "hints": [
+          "Show three cards one after another—remove each before presenting the next.",
+          "Sequence order: Flame/Torch -> Moon -> Star.",
+          "Present RELIC #1, then RELIC #5, then RELIC #6 one at a time."
+        ],
+        "success_message": "Each mural ignites in silver fire as the iron grille retracts into the stone ceiling!"
+      },
+      {
+        "puzzle_id": "1.6",
+        "name": "The Final Door",
+        "object_name": "Cellar Vault Seal",
+        "scene_image": "haunted_mansion_hard.jpg",
+        "hotspot": [0.70, 0.26, 0.22, 0.52],
+        "hotspot_center": [0.81, 0.52],
+        "story_context": "A reinforced vault door seals Blackwood Manor from the underground excavation below.",
+        "clue": "Two seals bar the threshold: Stage 1—bind the Manor's Key with the Resonance Crystal together. Stage 2—invert the Moon upside-down (180 deg) to eclipse the lock.",
+        "interaction_type": "multi_step",
+        "required_markers": [0, 3, 5],
+        "points": 250,
+        "solve_sfx": "padlock_unlock",
+        "stages": [
+          {
+            "label": "Stage 1/2: Bind Key & Crystal",
+            "interaction_type": "combination",
+            "required_markers": [0, 3],
+            "partial_response": "Half the seal resonates—hold both Key and Crystal together!",
+            "wrong_response": "The vault hums weakly; Stage 1 requires Key and Crystal together."
+          },
+          {
+            "label": "Stage 2/2: Invert the Moon (180 deg)",
+            "interaction_type": "orientation",
+            "required_markers": [5],
+            "target_angle_deg": 180.0,
+            "tolerance_deg": 25.0,
+            "wrong_response": "Stage 2 requires the silver Moon relic.",
+            "wrong_angle_response": "Moon glyph active—turn the card upside-down so TOP points down (180 deg)!"
+          }
+        ],
+        "wrong_response": "The vault seal resists that combination.",
+        "hints": [
+          "This lock has two stages: first a 2-card pair, then 1 rotated card.",
+          "Stage 1: Key + Crystal together. Stage 2: Moon turned upside-down (180 deg).",
+          "Show RELIC #0 + #3 simultaneously, then hold RELIC #5 at 180 deg."
+        ],
+        "success_message": "Massive iron bolts slide back! Beyond the door, ancient carved stairs descend beneath the manor."
+      }
+    ]
+  }
+}

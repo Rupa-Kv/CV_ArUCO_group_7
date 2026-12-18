@@ -1,0 +1,57 @@
+{
+  "dictionary": "DICT_4X4_50",
+  "orientation_tolerance_deg": 25.0,
+  "hold_duration_sec": 0.65,
+  "dropout_grace_sec": 0.25,
+  "sequence_absence_cooldown_sec": 0.7,
+  "markers": {
+    "0": {
+      "name": "Key",
+      "card_label": "RELIC #0",
+      "archetype": "Unlocking & Access",
+      "description": "An iron-toothed relic capable of opening locks and authorizing seals."
+    },
+    "1": {
+      "name": "Torch",
+      "card_label": "RELIC #1",
+      "archetype": "Flame & Illumination",
+      "description": "A burning flame glyph that reveals hidden truths in darkness."
+    },
+    "2": {
+      "name": "Magnifying Glass",
+      "card_label": "RELIC #2",
+      "archetype": "Inspection & Analysis",
+      "description": "A precision lens glyph for reading faded ciphers and scanning locks."
+    },
+    "3": {
+      "name": "Crystal",
+      "card_label": "RELIC #3",
+      "archetype": "Resonance & Energy",
+      "description": "A faceted mineral glyph pulsing with harmonic temporal energy."
+    },
+    "4": {
+      "name": "Gear",
+      "card_label": "RELIC #4",
+      "archetype": "Machinery & Drive",
+      "description": "A brass cogwheel glyph that engages clockwork and mechanical drives."
+    },
+    "5": {
+      "name": "Moon",
+      "card_label": "RELIC #5",
+      "archetype": "Night, Tides & Cooling",
+      "description": "A silver crescent glyph governing eclipse seals and cooling cycles."
+    },
+    "6": {
+      "name": "Star",
+      "card_label": "RELIC #6",
+      "archetype": "Guidance & Stellar Power",
+      "description": "A celestial compass glyph pointing toward midnight and stellar alignment."
+    },
+    "7": {
+      "name": "Book",
+      "card_label": "RELIC #7",
+      "archetype": "Lore & Archive Codex",
+      "description": "An archival tome glyph holding ancient lore and Thorne's digital logs."
+    }
+  }
+}

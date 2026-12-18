@@ -1,0 +1,167 @@
+{
+  "room_id": "ancient_tomb",
+  "name": "Ancient Tomb",
+  "act_title": "Act II: The Sunken Sanctuary",
+  "theme": {
+    "bg_primary": [30, 24, 18],
+    "bg_secondary": [54, 42, 28],
+    "accent": [72, 209, 204],
+    "text_muted": [196, 182, 155]
+  },
+  "difficulties": {
+    "basic": [
+      {
+        "puzzle_id": "2.1",
+        "name": "The Forgotten Inscription",
+        "object_name": "Eroded Sandstone Stele",
+        "scene_image": "ancient_tomb_basic.jpg",
+        "hotspot": [0.16, 0.20, 0.16, 0.50],
+        "hotspot_center": [0.24, 0.44],
+        "story_context": "Microscopic glyphs cover a weathered sandstone stele at the tomb's threshold.",
+        "clue": "The ancient script is worn finer than sand. Only a keen inspecting lens can recover the eroded cipher.",
+        "interaction_type": "single",
+        "required_markers": [2],
+        "points": 100,
+        "solve_sfx": "inspect",
+        "wrong_response": "The hairline carvings remain blurred and unreadable without magnification.",
+        "hints": [
+          "Use a scholar's or detective's tool for close inspection.",
+          "Look for the lens / magnifying symbol among your relics.",
+          "Present RELIC #2 (Magnifying Glass) steadily in front of the camera."
+        ],
+        "success_message": "The lens sharpens the ancient script: 'The obsidian chest yields only to the silver orb of night.'"
+      },
+      {
+        "puzzle_id": "2.2",
+        "name": "The Sealed Stone Chest",
+        "object_name": "Carved Obsidian Chest",
+        "scene_image": "ancient_tomb_basic.jpg",
+        "hotspot": [0.62, 0.48, 0.26, 0.26],
+        "hotspot_center": [0.75, 0.60],
+        "story_context": "A heavy obsidian chest rests in a torchlit alcove, bearing a crescent-shaped hollow on its lid.",
+        "clue": "A crescent depression marks the lid. Offer the silver orb of night that commands the subterranean tides.",
+        "interaction_type": "single",
+        "required_markers": [5],
+        "points": 100,
+        "solve_sfx": "stone_chest",
+        "wrong_response": "The obsidian lid stays sealed; the crescent hollow rejects that relic.",
+        "hints": [
+          "Match the crescent shape to a night-sky relic.",
+          "Use the Moon glyph referenced in the stele's translation.",
+          "Present RELIC #5 (Moon) steadily in front of the camera."
+        ],
+        "success_message": "The stone lid glides aside, revealing an engraved Bronze Astrolabe Shard!"
+      }
+    ],
+    "intermediate": [
+      {
+        "puzzle_id": "2.3",
+        "name": "The Rotating Guardian",
+        "object_name": "Basalt Sentinel Statue",
+        "scene_image": "ancient_tomb_intermediate.jpg",
+        "hotspot": [0.21, 0.14, 0.18, 0.54],
+        "hotspot_center": [0.30, 0.38],
+        "story_context": "A towering basalt guardian blocks the inner corridor; a circular stone cog sits recessed in its chest.",
+        "clue": "Turn the ancient Cog a quarter-turn clockwise toward the eastern sunrise (90 deg) to bow the Guardian's spear.",
+        "interaction_type": "orientation",
+        "required_markers": [4],
+        "target_angle_deg": 90.0,
+        "tolerance_deg": 25.0,
+        "points": 150,
+        "solve_sfx": "guardian_gear",
+        "wrong_response": "The Guardian's cyan eyes flare—only the Gear relic engages its chest.",
+        "wrong_angle_response": "Cog seated, but alignment is off! Rotate quarter-turn clockwise so TOP points right (90 deg).",
+        "hints": [
+          "Use the mechanical Cog/Gear relic and rotate it clockwise.",
+          "Point the card's TOP arrow toward the right side (90 deg).",
+          "Hold RELIC #4 (Gear) at 90 deg (+/-25 deg) until locked."
+        ],
+        "success_message": "Stone counterweights rumble deep beneath the floor as the Guardian lowers its spear!"
+      },
+      {
+        "puzzle_id": "2.4",
+        "name": "The Sacred Altar",
+        "object_name": "Obsidian Resonance Altar",
+        "scene_image": "ancient_tomb_intermediate.jpg",
+        "hotspot": [0.54, 0.46, 0.32, 0.34],
+        "hotspot_center": [0.71, 0.58],
+        "story_context": "Two offering bowls crown the sanctuary altar—one blackened by ash, one lined with raw quartz.",
+        "clue": "Marry eternal Flame with living Crystal in the exact same instant, and the sanctuary will open its inner gate.",
+        "interaction_type": "combination",
+        "required_markers": [1, 3],
+        "points": 150,
+        "solve_sfx": "fire_whoosh",
+        "partial_response": "One bowl ignites, but eternal Flame and living Crystal must shine together!",
+        "wrong_response": "The obsidian bowls remain cold and dark.",
+        "hints": [
+          "Show two cards simultaneously: one for fire, one for mineral crystal.",
+          "Pair Torch and Crystal side-by-side.",
+          "Hold RELIC #1 (Torch) and RELIC #3 (Crystal) together in frame."
+        ],
+        "success_message": "Cyan light refracts across the chamber, illuminating the four-pillar Sanctum Gate!"
+      }
+    ],
+    "hard": [
+      {
+        "puzzle_id": "2.5",
+        "name": "The Guardian's Sequence",
+        "object_name": "Four-Pillar Sanctum Gate",
+        "scene_image": "ancient_tomb_hard.jpg",
+        "hotspot": [0.18, 0.22, 0.22, 0.46],
+        "hotspot_center": [0.29, 0.44],
+        "story_context": "Four monolithic pillars guard the inner sanctum, carved with the four duties of an Archive Seeker.",
+        "clue": "Walk the seeker's ritual in order: First record the Lore, second Inspect the hidden flaw, third Unlock the seal, and fourth claim the Crystal.",
+        "interaction_type": "sequence",
+        "required_markers": [7, 2, 0, 3],
+        "points": 200,
+        "solve_sfx": "iron_gate",
+        "wrong_response": "Sand pours from the lintel—the four-step ritual broke! Restart from Lore.",
+        "hints": [
+          "Present four cards one after another: Lore -> Inspect -> Unlock -> Shard.",
+          "Order: Book -> Magnifying Glass -> Key -> Crystal.",
+          "Present RELIC #7, then #2, then #0, then #3 one by one."
+        ],
+        "success_message": "All four basalt pillars sink cleanly into the floor, uncovering the Artifact Chamber!"
+      },
+      {
+        "puzzle_id": "2.6",
+        "name": "The Artifact Chamber",
+        "object_name": "Aethelgard Conduit Pedestal",
+        "scene_image": "ancient_tomb_hard.jpg",
+        "hotspot": [0.63, 0.50, 0.24, 0.30],
+        "hotspot_center": [0.75, 0.63],
+        "story_context": "At the tomb's heart, ancient stone frames a concealed modern steel elevator hatch beneath a glowing pedestal.",
+        "clue": "Two trials guard the descent: Stage 1—point the Guiding Star West (270 deg / left) to align the astral lock. Stage 2—unite Crystal and Moon together to engage the lift.",
+        "interaction_type": "multi_step",
+        "required_markers": [6, 3, 5],
+        "points": 250,
+        "solve_sfx": "elevator_hatch",
+        "stages": [
+          {
+            "label": "Stage 1/2: Point Star West (270 deg)",
+            "interaction_type": "orientation",
+            "required_markers": [6],
+            "target_angle_deg": 270.0,
+            "tolerance_deg": 25.0,
+            "wrong_response": "Stage 1 requires the celestial Star relic.",
+            "wrong_angle_response": "Star detected—turn it West so TOP points left (270 deg)!"
+          },
+          {
+            "label": "Stage 2/2: Unite Crystal & Moon",
+            "interaction_type": "combination",
+            "required_markers": [3, 5],
+            "partial_response": "Half the conduit charges—hold Crystal and Moon together!",
+            "wrong_response": "Stage 2 requires Crystal and Moon together."
+          }
+        ],
+        "wrong_response": "The conduit pedestal rejects that input.",
+        "hints": [
+          "Stage 1 rotates Star to 270 deg (left); Stage 2 pairs two luminous relics.",
+          "First Star pointing left (270 deg), then Crystal + Moon together.",
+          "Hold RELIC #6 at 270 deg, then show RELIC #3 + #5 simultaneously."
+        ],
+        "success_message": "Stone slabs retract to reveal a steel quantum lift descending into cobalt light!"
+      }
+    ]
+  }
+}

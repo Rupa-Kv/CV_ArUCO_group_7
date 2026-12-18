@@ -1,0 +1,68 @@
+{
+  "title": "THE MERIDIAN ARCHIVE",
+  "subtitle": "ArUco Escape — A Computer Vision Mystery",
+  "main_intro": [
+    "Dr. Aris Thorne—historian, archaeologist, and quantum physicist—has vanished inside his private research complex: The Meridian Archive.",
+    "His final encrypted distress log warns that an unstable temporal artifact, the Aethelgard Core, is approaching critical overload.",
+    "To seal the Core and free Thorne from a temporal stasis lock, you must explore three interconnected chambers spanning three eras: his ancestral Haunted Mansion, a subterranean Ancient Tomb, and a hidden Secret Laboratory.",
+    "Eight physical Relic Cards sit before you. None carry their true names—only neutral codes (RELIC #0 through RELIC #7). Read every clue carefully, test your deductions before the scanner, and uncover the secret of the Archive."
+  ],
+  "rooms": {
+    "haunted_mansion": {
+      "intro": [
+        "ACT I — BLACKWOOD MANOR (HAUNTED MANSION)",
+        "Heavy oak doors slam shut behind you as cold wind sweeps the candlelit foyer. Oil portraits stare from shadowed alcoves beside a frozen grandfather clock.",
+        "Thorne's leather notebook lies open on the hall table: 'Only those who see by truth's light and keep the old clock's promise may descend beneath the manor.'"
+      ],
+      "level_transitions": {
+        "basic": "The Basic manor locks yield! Hidden blueprints point toward the frozen Grandfather Clock and a concealed passage (Intermediate Unlocked).",
+        "intermediate": "Stone gears grind as the false bookcase swings wide, revealing a spiral descent into the deep cellar (Hard Unlocked)."
+      },
+      "completion": [
+        "The iron-bound cellar vault groans open, releasing stale air from centuries below Blackwood Manor.",
+        "Torchlight flickers along damp stone stairs descending far beneath the foundation—not into a wine cellar, but into carved sandstone older than the estate itself.",
+        "ACT I COMPLETE — ANCIENT TOMB UNLOCKED."
+      ]
+    },
+    "ancient_tomb": {
+      "intro": [
+        "ACT II — THE SUNKEN SANCTUARY (ANCIENT TOMB)",
+        "Beneath the manor lies a forgotten pre-classical tomb bathed in faint cyan luminescence. Eroded hieroglyphs cover sandstone pillars and a silent basalt guardian.",
+        "Thorne's field journal rests on a fallen column: 'The ancients didn't worship gods—they guarded a resonant shard. Align their observatory or the sanctuary seals forever.'"
+      ],
+      "level_transitions": {
+        "basic": "With the stone chest unsealed, an Astrolabe Shard points inward toward the Basalt Guardian and Obsidian Altar (Intermediate Unlocked).",
+        "intermediate": "Cyan resonance beams pierce the darkness, exposing four monolithic pillars guarding the inner sanctum (Hard Unlocked)."
+      },
+      "completion": [
+        "The Artifact Chamber's pedestal hums—not with ancient magic, but with concealed stainless steel beneath carved basalt!",
+        "The tomb floor parts silently, unveiling a pressurized elevator bathed in sterile cobalt emergency strobes.",
+        "ACT II COMPLETE — SECRET LABORATORY UNLOCKED."
+      ]
+    },
+    "secret_lab": {
+      "intro": [
+        "ACT III — THE AETHELGARD CORE (SECRET LABORATORY)",
+        "The lift opens into Dr. Thorne's underground quantum facility. Red hazard beacons pulse across brushed steel bulkheads while the containment Core hums ominously.",
+        "A pre-recorded terminal loop echoes: 'If you have reached the lab, my containment loop failed. Use the eight glyphs as optical quantum keys to initiate the Emergency Shutdown!'"
+      ],
+      "level_transitions": {
+        "basic": "Auxiliary turbines roar back to life, energizing the Security Wing laser grid and dual-bus relays (Intermediate Unlocked).",
+        "intermediate": "Core plasma voltage stabilizes! Only the Master Containment Lock and Emergency Scram Console remain (Hard Unlocked)."
+      },
+      "completion": [
+        "The Aethelgard Core powers down from blinding crimson into tranquil emerald light.",
+        "With a soft hiss, the temporal stasis alcove unseals and Dr. Aris Thorne steps forward, blinking in disbelief.",
+        "'You deciphered all eight Relics across every era of the Archive,' Thorne smiles. 'The temporal loop is broken—and the Core is finally safe.'"
+      ]
+    }
+  },
+  "final_reveal": {
+    "headline": "ARCHIVE RESTORED — DR. THORNE RESCUED!",
+    "epilogue": [
+      "Together, you and Dr. Thorne archive the eight Relic Glyphs—Key, Torch, Magnifying Glass, Crystal, Gear, Moon, Star, and Book—completing the Meridian Cipher.",
+      "From Victorian candlelit secrets to ancient resonant stone and quantum containment, every era of the Archive proved to be part of one continuous protective lock.",
+      "Thank you for playing ArUco Escape!"
+    ]
+  }
+}
